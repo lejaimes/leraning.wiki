@@ -28,8 +28,12 @@ Preguntas para resolver por grupo jurídico de la JEP:
 
 
 ---  
-
-
+|Descripción Contenido|Diccionario de datos|Estado de la gestión|Entidad que realiza la gestión|Mecanismo recepción información|Mecanismo jurídico|Metodología recolección datos|Temporalidad reflejada|Fecha actualización|
+|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |
 
 
 
